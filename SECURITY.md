@@ -2,7 +2,7 @@
 
 ## Report a problem
 
-If you can see **Report a vulnerability** on the repository's [Security tab](https://github.com/Kendot1/github-skill-discovery/security), use it to report vulnerabilities privately. If the option is unavailable, use an existing private channel with a maintainer or open an issue asking for one. Do not include vulnerability details or files in that issue.
+If you can see **Report a vulnerability** on the repository's [Security tab](https://github.com/Kendot1/SkillSuri/security), use it to report vulnerabilities privately. If the option is unavailable, use an existing private channel with a maintainer or open an issue asking for one. Do not include vulnerability details or files in that issue.
 
 In a private report, include the affected commit, Python version and operating system, the command involved, and expected versus observed behavior. Use redacted output or fictional fixtures. Do not send credentials, review files, private paths, third-party content, or real user data. Test only against projects and data you have permission to use.
 

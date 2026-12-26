@@ -4,7 +4,7 @@
 
 Find agent skills for a development task, inspect the exact instructions, and choose which ones your project can use. This is a Python command-line tool for public GitHub repositories. If you want a predefined bundle instead, see [Engineering Agent Skills](https://github.com/Kendot1/engineering-agent-skills).
 
-*Formerly GitHub Skill Discovery. The repository URL and commands are unchanged.*
+*Formerly GitHub Skill Discovery. The canonical repository is now SkillSuri; command names are unchanged.*
 
 <a name="why-github-skill-discovery"></a>
 
@@ -14,7 +14,7 @@ Suppose you need help reviewing React forms. The picker shows candidate `SKILL.m
 
 ## Try it: find a skill for your task
 
-You need Python 3.9 or newer. Use a maintained Python version for everyday work. There are no packages to install and no GitHub token to configure. Clone the tool with Git as shown below, or extract a [release archive](https://github.com/Kendot1/github-skill-discovery/releases) and open a terminal in its folder:
+You need Python 3.9 or newer. Use a maintained Python version for everyday work. There are no packages to install and no GitHub token to configure. Clone the tool with Git as shown below, or extract a [release archive](https://github.com/Kendot1/SkillSuri/releases/latest) and open a terminal in its folder:
 
 ```text
 git clone https://github.com/Kendot1/SkillSuri.git
